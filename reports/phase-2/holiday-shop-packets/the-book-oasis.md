@@ -37,3 +37,7 @@ Official homepage `https://thebookoasis.com/`, observed 2026-11-28T16:03:50Z, SH
 - Provide current price, stock/lead-time, image-use permission, and fulfillment/pickup terms.
 - Confirm whether the gift-card link is current and referral-permitted.
 - Specify a merchant-controlled checkout destination and correction/maintenance contact.
+
+## Phase 2 live discovery — 2026-11-29 UTC
+
+The verified official site links to a Bookshop.org storefront attributed to The Book Oasis. Eighteen selected actual book rows, including published price and catalog action status, are retained privately. They are **external catalog products**: no physical-store stock, pickup, reservation eligibility, image-use permission, or merchant confirmation is established. See [live assortment metrics](../holiday-shop-live-assortment-metrics.md).

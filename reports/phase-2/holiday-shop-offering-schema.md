@@ -20,6 +20,13 @@
 | `source_provenance` | Source URL, observed time, snapshot SHA-256, capture type, and resolution method. Raw snapshots remain local. |
 | `evidence_status` | `supported`, `advertised`, `unknown`, `conflicting`, or `unverified`. |
 | `unknowns_and_confirmation` | Specific limits: current stock, price, fulfillment, permission, and participation. |
+| `reservation_eligibility` | `merchant_confirmed`, `not_eligible`, `unknown`, or `not_applicable`. A catalog does not imply reservation eligibility. |
+| `merchant_confirmation_status` | `unconfirmed`, `merchant_confirmed`, `merchant_declined`, or `not_contacted`. Phase 2 contains no outreach. |
+| `fulfillment_methods` | Observed published method(s), `unknown`, or `advertised_not_tested`; never infer pickup/shipping from a cart. |
+| `availability_observed_at` | UTC instant associated with availability; it is not an inventory guarantee. |
+| `producer_seller_relationship` | Distinguishes merchant seller, external catalog seller, venue/aggregator, and producer where supported. |
+| `editorial_gifting_attributes` | Clearly editorial tags for owner review; no suitability or health claim. |
+| `image_use_permission_status` | `unknown`, `merchant_granted`, `platform_terms_review_required`, or `not_applicable`. Public image is not reuse permission. |
 
 ## Guardrails
 

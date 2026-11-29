@@ -8,9 +8,8 @@
 |---|---|---|
 | Merchant identity | Natural Food Exchange | Supported |
 | Advertised civic location | 39 Pleasant St #1A, Stoneham, MA 02180 | Supported by official-site and independent listing evidence |
-| Physical-graph linkage | Existing diagnostic dossier links the commercial location at 39 Pleasant St, unit 1A; this packet does not change its physical graph. | Corroborated dossier evidence |
+| Physical-graph linkage | No accepted physical-graph linkage in the Phase 2.2R dossier; advertised location is 39 Pleasant St, unit 1A. This corrects the earlier packet's overstatement and does not change the graph. | Unknown linkage; civic address supported |
 | Official site | `https://naturalfoodexchange.com/` | Supported |
-| Published commercial telephone | 781-944-8498 | Supported |
 | Published categories | Natural and organic products; nutritious foods, supplements, and wellness products. Independent listing also names teas and herbs. | Advertised / independently corroborated |
 | Published hours | Tue–Fri 10:00–19:00; Sat 09:00–17:00; Sun–Mon closed. | Advertised at observation |
 | Digital pathways | Official web presence and contact pathway observed. Order, pickup, shipping, and cart were not evidenced. | Unknown transaction capability |
@@ -30,7 +29,7 @@ No individual product name, price, or image was retained. Each row is an **edito
 
 ## Provenance
 
-Official-site search capture `https://naturalfoodexchange.com/`, observed 2026-11-28T21:12:31Z, retained in `data/phase22r/search-09-C.json`, supports identity, address/unit, phone, categories, and hours. An independent Patch listing captured at the same observation time corroborates address/category/hours. Phase 2.2R independently reviewed the cited dossier fields as supported. Raw source evidence remains outside Git.
+Official-site search capture `https://naturalfoodexchange.com/`, observed 2026-11-28T21:12:31Z, supports identity, address/unit, categories, and hours. An independent Patch listing captured at the same observation time corroborates address/category/hours. Phase 2.2R independently reviewed the cited dossier fields as supported. Raw source evidence remains outside Git.
 
 ## Merchant confirmation checklist
 
@@ -38,3 +37,7 @@ Official-site search capture `https://naturalfoodexchange.com/`, observed 2026-1
 - Provide current, merchant-approved gift products with names, price, stock, and image-use permission.
 - Confirm ingredients/allergens where applicable and pickup, shipping, ordering, gift-card, and age/health-related limits.
 - Approve any referral destination and correction/maintenance process.
+
+## Phase 2 live discovery — 2026-11-29 UTC
+
+The official site embeds Ecwid store `13433173`. The approved `app.ecwid.com` safe probes were robots-allowed but returned 404/403; no product rows were created. This is a catalog-access limitation, not a zero-inventory finding. A merchant-approved public catalog view is required before a product assortment, reservation eligibility, fulfillment or image-use status can be recorded. See [live assortment metrics](../holiday-shop-live-assortment-metrics.md).

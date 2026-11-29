@@ -36,3 +36,7 @@ Homepage SHA-256 `0af4fe6aff44d32920369951b8101eb2a949ed61b5c4a57c85ffdf31681efa
 - Approve photo use and provide merchant-authorized image URLs if desired.
 - Confirm fulfillment, pickup, shipping, return, tax, and customer-service terms.
 - Designate the permitted checkout/referral endpoint and maintenance process.
+
+## Phase 2 live discovery — 2026-11-29 UTC
+
+The official shop exposed 15 named products/gift-card entries: ten marked available and five marked sold out at observation. Prices, product URLs, condition excerpts where retained, and published image references are retained privately. Each is unconfirmed; unique versus replenishable status, fulfillment, reservation eligibility, and image-use permission remain unknown. See [live assortment metrics](../holiday-shop-live-assortment-metrics.md).
